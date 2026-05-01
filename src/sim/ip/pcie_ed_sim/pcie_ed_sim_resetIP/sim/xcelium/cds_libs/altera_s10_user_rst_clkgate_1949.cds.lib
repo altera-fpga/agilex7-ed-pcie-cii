@@ -1,0 +1,5 @@
+
+DEFINE                     work                             ./../libraries/work/                            
+DEFINE                     altera_s10_user_rst_clkgate_1949 ./../libraries/altera_s10_user_rst_clkgate_1949/
+INCLUDE simulator.cds.lib                                                                                   
+SOFTINCLUDE device.cds.lib                                                                                  

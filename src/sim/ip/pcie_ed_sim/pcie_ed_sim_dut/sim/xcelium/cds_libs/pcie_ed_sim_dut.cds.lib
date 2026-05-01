@@ -1,0 +1,5 @@
+
+DEFINE                     work            ./../libraries/work/           
+DEFINE                     pcie_ed_sim_dut ./../libraries/pcie_ed_sim_dut/
+INCLUDE simulator.cds.lib                                                 
+SOFTINCLUDE device.cds.lib                                                

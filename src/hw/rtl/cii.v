@@ -31,7 +31,7 @@ module cii (
           else
 	        cii_req_q <= {cii_req_q[5:0],cii_req};
 
-	// deassert cii_halt upon cii_req
+	// generate cii_halt pulse upon cii_req
 	assign deassert_halt = cii_req & ~cii_req_q[0];
 
 	always @(posedge clk or negedge reset_n)
@@ -45,21 +45,45 @@ module cii (
 			if (deassert_halt) begin
 				cii_halt_q <= 1'b0;
 
-				// Override Capabilities Pointer at byte offset 0x34
-				if (cii_addr == 10'h00d) begin          // dword addr=0x00d
-					if (!cii_wr) begin
-						cii_override_en_q <= 1'b1;	    // override
-						cii_override_din_q <= 32'h060;  // read data with 0x60
-					end
+				// Override Capabilities Pointer
+				//  - byte offset: 12'h034 (dword offset: 10'h00d)
+				//  - override start of the capability chain
+
+				if (cii_addr == 10'h00d) begin 
+					cii_override_en_q <= 1'b1;	    // override
+					cii_override_din_q <= 32'h060;  // read data with 0x60
 				end
 				
-				// Insert VPD Capability at byte offset 0x60
-				if (cii_addr == 10'h018) begin          // dword addr=0x018
-					if (!cii_wr) begin
-						cii_override_en_q <= 1'b1;		  // override read data
-						cii_override_din_q <= 32'h04003;  // next cap. ptr=0x40, ID=0x03
-					end
+				// Insert VPD Capability register
+				//  - byte offset: 12'h060 (dword offset: 10'h018)
+				
+				if (cii_addr == 10'h018) begin 
+					cii_override_en_q <= 1'b1;		  // override read data
+					cii_override_din_q <= 32'h04003;  // next cap. ptr=0x40, ID=0x03
 				end
+
+				// Override Command register 
+				// - byte offset: 12'h004 (dword offset: 10'h001)
+				//   - bit[1] Memory Space Enable
+				//   - bit[2] Bus Master Enable
+
+                                if (cii_addr == 10'h001) begin
+                                        cii_override_en_q <= 1'b1;
+                                        cii_override_din_q <= 32'h00100106;
+                                end
+
+				// Override Class Code and Revision ID register 
+				// - byte offset: 12'h008 (dword offset: 10'h002)
+				//   - bit[31:24] Base Class Code       0xca
+				//   - bit[23:16] Sub-Class Code        0xfe
+				//   - bit[15:8]  Programming Interface 0x00
+				//   - bit[7:0]   Revision ID           0x02
+
+				if (cii_addr == 10'h002) begin	
+					cii_override_en_q <= 1'b1;
+					cii_override_din_q <= 32'hcafe0002;  
+				end
+
 			end
 			else begin
 				cii_halt_q <= 1'b1;

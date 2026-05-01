@@ -1,0 +1,18 @@
+# system info pcie_ed_sim_resetIP on 2026.03.29.06:49:27
+system_info:
+name,value
+DEVICE,AGIB027R29A1E1VB
+DEVICE_FAMILY,Agilex 7
+GENERATION_ID,0
+#
+#
+# Files generated for pcie_ed_sim_resetIP on 2026.03.29.06:49:27
+files:
+filepath,kind,attributes,module,is_top
+sim/pcie_ed_sim_resetIP.v,VERILOG,CONTAINS_INLINE_CONFIGURATION,pcie_ed_sim_resetIP,true
+altera_s10_user_rst_clkgate_1949/sim/altera_s10_user_rst_clkgate.sv,SYSTEM_VERILOG,,altera_s10_user_rst_clkgate,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+pcie_ed_sim_resetIP.resetIP,altera_s10_user_rst_clkgate

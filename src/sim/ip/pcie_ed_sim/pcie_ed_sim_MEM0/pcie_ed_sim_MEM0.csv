@@ -1,0 +1,19 @@
+# system info pcie_ed_sim_MEM0 on 2026.03.29.06:49:29
+system_info:
+name,value
+DEVICE,AGIB027R29A1E1VB
+DEVICE_FAMILY,Agilex 7
+GENERATION_ID,0
+#
+#
+# Files generated for pcie_ed_sim_MEM0 on 2026.03.29.06:49:29
+files:
+filepath,kind,attributes,module,is_top
+sim/pcie_ed_sim_MEM0.v,VERILOG,CONTAINS_INLINE_CONFIGURATION,pcie_ed_sim_MEM0,true
+altera_avalon_onchip_memory2_1939/sim/pcie_ed_sim_MEM0_MEM0.hex,HEX,,pcie_ed_sim_MEM0_altera_avalon_onchip_memory2_1939_lhjnu7y,false
+altera_avalon_onchip_memory2_1939/sim/pcie_ed_sim_MEM0_altera_avalon_onchip_memory2_1939_lhjnu7y.v,VERILOG,,pcie_ed_sim_MEM0_altera_avalon_onchip_memory2_1939_lhjnu7y,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+pcie_ed_sim_MEM0.MEM0,pcie_ed_sim_MEM0_altera_avalon_onchip_memory2_1939_lhjnu7y
