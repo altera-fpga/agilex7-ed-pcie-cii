@@ -1,45 +1,55 @@
 # -------------------------------------------------------------------------- #
 #
-# Copyright (C) 2024  Intel Corporation. All rights reserved.
-# Your use of Intel Corporation's design tools, logic functions 
+# Copyright (C) 2025  Altera Corporation. All rights reserved.
+# Your use of Altera Corporation's design tools, logic functions 
 # and other software and tools, and any partner logic 
 # functions, and any output files from any of the foregoing 
 # (including device programming or simulation files), and any 
 # associated documentation or information are expressly subject 
-# to the terms and conditions of the Intel Program License 
-# Subscription Agreement, the Intel Quartus Prime License Agreement,
-# the Intel FPGA IP License Agreement, or other applicable license
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, the Altera Quartus Prime License Agreement,
+# the Altera IP License Agreement, or other applicable license
 # agreement, including, without limitation, that your use is for
 # the sole purpose of programming logic devices manufactured by
-# Intel and sold by Intel or its authorized distributors.  Please
-# refer to the Intel FPGA Software License Subscription Agreements 
+# Altera and sold by Altera or its authorized distributors.  Please
+# refer to the Altera Software License Subscription Agreements 
 # on the Quartus Prime software download page.
 #
 # -------------------------------------------------------------------------- #
 #
 # Quartus Prime
-# Version 24.3.0 Build 212 11/18/2024 SC Pro Edition
-# Date created = 08:31:16  December 30, 2024
+# Version 25.3.1 Build 100 12/19/2025 Patches 1.02 SC Pro Edition
+# Date created = 06:47:16  March 29, 2026
 #
 # -------------------------------------------------------------------------- #
 set_global_assignment -name TOP_LEVEL_ENTITY pcie_ed_top
-set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
-set_global_assignment -name ORIGINAL_QUARTUS_VERSION 24.3.0
-set_global_assignment -name PROJECT_CREATION_TIME_DATE "08:31:16  DECEMBER 30, 2024"
-set_global_assignment -name LAST_QUARTUS_VERSION "24.3.0 Pro Edition"
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "25.3.1 SP1.02"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "06:47:16  MARCH 29, 2026"
+set_global_assignment -name LAST_QUARTUS_VERSION "25.3.1 SP1.02 Pro Edition"
 set_global_assignment -name FAMILY "Agilex 7"
-#set_global_assignment -name DEVICE AGIB027R29A1E2VR3
 set_global_assignment -name DEVICE AGIB027R29A1E1VB
+set_global_assignment -name IP_FILE ip/pcie_ed/pcie_ed_dut.ip
+set_global_assignment -name IP_FILE ip/pcie_ed/pcie_ed_resetIP.ip
+set_global_assignment -name IP_FILE ip/pcie_ed/pcie_ed_pio0.ip
+set_global_assignment -name IP_FILE ip/pcie_ed/pcie_ed_MEM0.ip
+set_global_assignment -name QSYS_FILE pcie_ed.qsys
+set_global_assignment -name VERILOG_FILE pcie_ed_top.v
+set_global_assignment -name VERILOG_FILE rtl/cii.v
+set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
+set_global_assignment -name PWRMGT_LINEAR_FORMAT_N "-12"
 set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
 set_global_assignment -name MAX_CORE_JUNCTION_TEMP 100
 set_location_assignment PIN_CD58 -to pin_perst_reset_n
-set_instance_assignment -name VIRTUAL_PIN ON -to pin_perst_n_o_reset_n
+set_instance_assignment -name VIRTUAL_PIN ON -to pin_perst_n_o_reset_n -entity pcie_ed_top
 set_instance_assignment -name IO_STANDARD 1.0V -to pin_perst_reset_n -entity pcie_ed_top
 set_instance_assignment -name IO_STANDARD 1.2V -to pin_perst_n_o_reset_n -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to fastp_pcie_* -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to *dummy_user_avmm_rst* -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to *dtk_reconfig_clk* -entity pcie_ed_top
 set_location_assignment PIN_DR68 -to refclk0_clk
-set_instance_assignment -name IO_STANDARD HCSL -to refclk0_clk
+set_instance_assignment -name IO_STANDARD HCSL -to refclk0_clk -entity pcie_ed_top
 set_location_assignment PIN_CU68 -to refclk1_clk
-set_instance_assignment -name IO_STANDARD HCSL -to refclk1_clk
+set_instance_assignment -name IO_STANDARD HCSL -to refclk1_clk -entity pcie_ed_top
 set_location_assignment PIN_DL74 -to hip_serial_tx_p_out0
 set_location_assignment PIN_DH73 -to hip_serial_tx_n_out0
 set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to hip_serial_tx_p_out0 -entity pcie_ed_top
@@ -137,13 +147,20 @@ set_location_assignment PIN_C77 -to hip_serial_rx_p_in15
 set_location_assignment PIN_E76 -to hip_serial_rx_n_in15
 set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to hip_serial_rx_p_in15 -entity pcie_ed_top
 set_global_assignment -name USE_CONF_DONE SDM_IO16
+set_location_assignment PIN_AN61 -to xcvr_reconfig_clk_clk
+set_instance_assignment -name IO_STANDARD "TRUE DIFFERENTIAL SIGNALING" -to xcvr_reconfig_clk_clk -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to xcvr_reconfig_address -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to xcvr_reconfig_read -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to xcvr_reconfig_write -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to xcvr_reconfig_writedata -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to xcvr_reconfig_readdata -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to xcvr_reconfig_readdatavalid -entity pcie_ed_top
+set_instance_assignment -name VIRTUAL_PIN ON -to xcvr_reconfig_waitrequest -entity pcie_ed_top
 set_global_assignment -name VID_OPERATION_MODE "PMBUS MASTER"
 set_global_assignment -name USE_PWRMGT_SCL SDM_IO0
 set_global_assignment -name USE_PWRMGT_SDA SDM_IO12
 set_global_assignment -name PWRMGT_BUS_SPEED_MODE "100 KHZ"
-set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
 set_global_assignment -name PWRMGT_SLAVE_DEVICE_TYPE OTHER
-set_global_assignment -name PWRMGT_LINEAR_FORMAT_N "-12"
 set_global_assignment -name PWRMGT_SLAVE_DEVICE0_ADDRESS 47
 set_global_assignment -name PWRMGT_SLAVE_DEVICE1_ADDRESS 00
 set_global_assignment -name PWRMGT_SLAVE_DEVICE2_ADDRESS 00
@@ -152,19 +169,12 @@ set_global_assignment -name PWRMGT_SLAVE_DEVICE4_ADDRESS 00
 set_global_assignment -name PWRMGT_SLAVE_DEVICE5_ADDRESS 00
 set_global_assignment -name PWRMGT_SLAVE_DEVICE6_ADDRESS 00
 set_global_assignment -name PWRMGT_SLAVE_DEVICE7_ADDRESS 00
-set_global_assignment -name PWRMGT_DIRECT_FORMAT_COEFFICIENT_M 1
 set_global_assignment -name PWRMGT_TRANSLATED_VOLTAGE_VALUE_UNIT VOLTS
 set_global_assignment -name PWRMGT_PAGE_COMMAND_ENABLE OFF
-set_global_assignment -name MESSAGE_DISABLE 14320
-set_global_assignment -name IP_FILE ip/pcie_ed_dut.ip
-set_global_assignment -name IP_FILE ip/pcie_ed_resetIP.ip
-set_global_assignment -name IP_FILE ip/pcie_ed_pio0.ip
-set_global_assignment -name IP_FILE ip/pcie_ed_MEM0.ip
-set_global_assignment -name QSYS_FILE ip/pcie_ed.qsys
-set_global_assignment -name VERILOG_FILE pcie_ed_top.v
-set_global_assignment -name VERILOG_FILE rtl/cii.v
+set_global_assignment -name MESSAGE_DISABLE 14320 -entity pcie_ed_top
 set_global_assignment -name SDC_FILE intel_rtile_pcie_ed.sdc.terp
 set_global_assignment -name ENABLE_SIGNALTAP ON
 set_global_assignment -name USE_SIGNALTAP_FILE stp1.stp
 set_global_assignment -name SIGNALTAP_FILE stp1.stp
 set_global_assignment -name BOARD default
+set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL

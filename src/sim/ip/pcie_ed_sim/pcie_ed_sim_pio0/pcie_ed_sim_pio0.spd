@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_hwtcl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_reset_sync.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_std_synchronizer_nocut.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_hwtcl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_reset_sync.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_std_synchronizer_nocut.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_hwtcl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_reset_sync.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_std_synchronizer_nocut.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_hwtcl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_reset_sync.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_std_synchronizer_nocut.v"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_avmm_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_avst_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_cpl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_crdt_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_fifos.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_rw.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/synopsys/intel_pcie_bam_v2_sch_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="vcs, vcsmx" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_avmm_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_avst_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_cpl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_crdt_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_fifos.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_rw.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/mentor/intel_pcie_bam_v2_sch_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="modelsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_avmm_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_avst_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_cpl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_crdt_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_fifos.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_rw.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/cadence/intel_pcie_bam_v2_sch_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="ncsim" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_avmm_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_avst_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_cpl.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_crdt_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_fifos.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_rw.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="intel_pcie_pio_1024_2531/sim/aldec/intel_pcie_bam_v2_sch_intf.sv"
+   type="SYSTEM_VERILOG"
+   library="intel_pcie_pio_1024_2531"
+   simulator="riviera" />
+ <file
+   path="sim/pcie_ed_sim_pio0.v"
+   type="VERILOG"
+   library="pcie_ed_sim_pio0"
+   hasInlineConfiguration="true" />
+ <topLevel name="pcie_ed_sim_pio0.pcie_ed_sim_pio0" />
+ <deviceFamily name="agilex7" />
+ <device name="AGIB027R29A1E1VB" />
+</simPackage>

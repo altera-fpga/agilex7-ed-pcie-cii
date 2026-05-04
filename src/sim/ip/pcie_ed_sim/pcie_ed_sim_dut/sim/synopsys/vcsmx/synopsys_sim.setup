@@ -1,0 +1,8 @@
+
+WORK > DEFAULT
+DEFAULT:                             ./libraries/work/                               
+work:                                ./libraries/work/                               
+altera_s10_configuration_clock_1916: ./libraries/altera_s10_configuration_clock_1916/
+intel_rtile_pcie_ast_1201:           ./libraries/intel_rtile_pcie_ast_1201/          
+pcie_ed_sim_dut:                     ./libraries/pcie_ed_sim_dut/                    
+OTHERS=_device_synopsys_sim.setup                                                    

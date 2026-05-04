@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<node xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:altera="http://www.altera.com/XMLSchema/Qsys/SystemTree">
+  <instanceKey xsi:type="xs:string">pcie_ed_sim_pio0</instanceKey>
+  <instanceData xsi:type="data">
+    <parameters></parameters>
+    <interconnectAssignments></interconnectAssignments>
+    <className>pcie_ed_sim_pio0</className>
+    <version>1.0</version>
+    <name>pcie_ed_sim_pio0</name>
+    <uniqueName>pcie_ed_sim_pio0</uniqueName>
+    <nonce>0</nonce>
+    <incidentConnections></incidentConnections>
+  </instanceData>
+  <children>
+    <node>
+      <instanceKey xsi:type="xs:string">pio0</instanceKey>
+      <instanceData xsi:type="data">
+        <parameters>
+          <parameter>
+            <name>DATA_WIDTH</name>
+            <value>1024</value>
+          </parameter>
+          <parameter>
+            <name>DEVICE_DIE_TYPES</name>
+            <value>HSSI_RNR HSSI_GDR MAIN_FM8</value>
+          </parameter>
+          <parameter>
+            <name>DEVICE_FAMILY</name>
+            <value>Agilex 7</value>
+          </parameter>
+          <parameter>
+            <name>PFNUM_WIDTH</name>
+            <value>2</value>
+          </parameter>
+          <parameter>
+            <name>PLD_FREQ</name>
+            <value>500</value>
+          </parameter>
+          <parameter>
+            <name>VFNUM_WIDTH</name>
+            <value>12</value>
+          </parameter>
+          <parameter>
+            <name>top_topology_hwtcl</name>
+            <value>Gen5 1x16, Interface - 1024 bit</value>
+          </parameter>
+        </parameters>
+        <interconnectAssignments></interconnectAssignments>
+        <className>intel_pcie_pio_1024</className>
+        <version>25.3.1</version>
+        <name>pio0</name>
+        <uniqueName>intel_pcie_bam_v2_hwtcl</uniqueName>
+        <fixedName>intel_pcie_bam_v2_hwtcl</fixedName>
+        <nonce>0</nonce>
+        <incidentConnections></incidentConnections>
+        <path>pcie_ed_sim_pio0.pio0</path>
+      </instanceData>
+      <children></children>
+    </node>
+  </children>
+</node>

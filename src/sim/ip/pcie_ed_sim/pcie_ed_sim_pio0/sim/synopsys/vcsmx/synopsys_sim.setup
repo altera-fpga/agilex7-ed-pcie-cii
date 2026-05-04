@@ -1,0 +1,7 @@
+
+WORK > DEFAULT
+DEFAULT:                          ./libraries/work/                    
+work:                             ./libraries/work/                    
+intel_pcie_pio_1024_2531:         ./libraries/intel_pcie_pio_1024_2531/
+pcie_ed_sim_pio0:                 ./libraries/pcie_ed_sim_pio0/        
+OTHERS=_device_synopsys_sim.setup                                      

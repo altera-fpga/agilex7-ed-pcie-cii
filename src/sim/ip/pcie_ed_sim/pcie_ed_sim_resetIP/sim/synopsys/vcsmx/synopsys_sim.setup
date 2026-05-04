@@ -1,0 +1,7 @@
+
+WORK > DEFAULT
+DEFAULT:                          ./libraries/work/                            
+work:                             ./libraries/work/                            
+altera_s10_user_rst_clkgate_1949: ./libraries/altera_s10_user_rst_clkgate_1949/
+pcie_ed_sim_resetIP:              ./libraries/pcie_ed_sim_resetIP/             
+OTHERS=_device_synopsys_sim.setup                                              
